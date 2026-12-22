@@ -83,8 +83,166 @@ footer{max-width:1180px;margin:0 auto;padding:0 18px 28px;color:var(--muted);fon
 </main>
 <footer>Unofficial community tool. Set requirements and matching fragments are based on the <a href="https://wiki.modeps.com/index.php?title=Shattered_Relics/Fragments" target="_blank" rel="noopener" style="color:#e2b65c">Mode PS Shattered Relics wiki</a>. Always check the wiki for current in-game details.</footer>
 <script>
-const DATA = {"sets": [{"name": "Absolute Unit", "need": 2, "effect": "Monster combat damage taken is reduced by 30% with two fragments or 50% with three. Reflects 50% or 100% of the damage remaining after the reduction.", "fragments": ["Dragon On a Bit", "Rune Escape", "Superior Tracking", "Armadylean Decree", "Divine Restoration", "Tactical Duelist", "Saradominist Defence", "Venomaster", "Briar Shield"]}, {"name": "The Alchemist", "need": 3, "effect": "Batches supported potion-making, herb cleaning and cooking actions from one make action.", "fragments": ["Golden Brick Road", "Dine & Dash", "Slay All Day", "Certified Farmer", "Homewrecker", "Mixologist", "Just Druid!", "Patch Cycle"]}, {"name": "Chain Magic", "need": 2, "effect": "Accurate Magic attacks have a 30% chance of an extra hit with two fragments or 60% with three.", "fragments": ["Thrall Damage", "Unholy Wizard", "Zamorakian Sight", "Mother's Magic Fossils", "Deeper Pockets", "Rooty Tooty 2x Runeys", "Hot on the Trail", "Imcando's Apprentice"]}, {"name": "The Craftsman", "need": 3, "effect": "Batches supported Crafting, Smithing and Fletching actions, including gem bolt tips.", "fragments": ["Rumple-Bow-String", "Dragon On a Bit", "Imcando's Apprentice", "Grave Robber", "Profletchional", "Pro Tips"]}, {"name": "Double Tap", "need": 2, "effect": "Accurate Ranged attacks have a 30% chance of an extra hit with two fragments or 60% with three.", "fragments": ["Smithing Double", "Rumple-Bow-String", "Rogues' Chompy Farm", "Unholy Ranger", "Armadylean Decree", "Chinchonkers", "Pro Tips"]}, {"name": "Drakan's Touch", "need": 2, "effect": "Direct damaging attacks have a 50% chance to heal 5% of damage dealt with two fragments or 10% with three.", "fragments": ["Unholy Wizard", "Zamorakian Sight", "Clued In", "Unholy Ranger", "Praying Respects", "Larger Recharger", "Special Discount", "Crack in the Armour"]}, {"name": "Endless Knowledge", "need": 3, "effect": "Claim the Arcane grimoire from the Sage to switch spellbooks while the set is active.", "fragments": ["Arcane Conduit", "Thrall Damage", "Enchanted Jeweler", "Alchemaniac", "Plank Stretcher", "Mother's Magic Fossils"]}, {"name": "Fast Metabolism", "need": 2, "effect": "Natural Hitpoints recovery ticks occur four times as often.", "fragments": ["Grave Robber", "Rock Solid", "Bandosian Might", "Larger Recharger", "Hot on the Trail", "Venomaster"]}, {"name": "Greedy Gatherer", "need": 2, "effect": "Doubles eligible gathered resources with two fragments and triples them with three. Bonus resources grant experience.", "fragments": ["Message In A Bottle", "Molten Miner", "Rock Solid", "Certified Farmer", "Chef's Catch", "Slash & Burn", "Just Druid!"]}, {"name": "Knife's Edge", "need": 2, "effect": "Increases max damage per missing Hitpoint by 0.3% with two fragments or 0.6% with three.", "fragments": ["Barbarian Pest Wars", "Message In A Bottle", "Slay All Day", "Bottomless Quiver", "Livin' On A Prayer", "Praying Respects", "Unholy Warrior", "Saradominist Defence", "Longshot"]}, {"name": "Last Recall", "need": 4, "effect": "Claim the Crystal of Memories from the Sage to save a location and return to it while the set is active. Instance restrictions apply.", "fragments": ["Enchanted Jeweler", "Rune Escape", "Clued In", "Slay 'n' Pay", "Superior Tracking", "Chinchonkers", "Homewrecker", "Profletchional", "Rooty Tooty 2x Runeys", "Smooth Criminal"]}, {"name": "Personal Banker", "need": 2, "effect": "Eligible gathered resources have a 50% chance of going to your bank with two fragments and are sent there with three if space allows.", "fragments": ["Smithing Double", "Alchemaniac", "Molten Miner", "Seedy Business", "Catch Of The Day", "Deeper Pockets", "Field Forager"]}, {"name": "Trailblazer", "need": 3, "effect": "Claim the Portable Waystone from the Sage to teleport to unlocked destinations while the set is active.", "fragments": ["Arcane Conduit", "Golden Brick Road", "Bottomless Quiver", "Seedy Business", "Chef's Catch", "Smooth Criminal", "Unholy Warrior", "Second Opinion"]}, {"name": "Twin Strikes", "need": 2, "effect": "Accurate Melee attacks have a 30% chance of an extra hit with two fragments or 60% with three.", "fragments": ["Barbarian Pest Wars", "Slay 'n' Pay", "Divine Restoration", "Livin' On A Prayer", "Tactical Duelist", "Bandosian Might", "Special Discount", "Heavy Handoff"]}, {"name": "Unchained Talent", "need": 3, "effect": "Gives an effective +8 boost to non-combat skills while active.", "fragments": ["Plank Stretcher", "Rogues' Chompy Farm", "Dine & Dash", "Catch Of The Day", "Slash & Burn", "Mixologist", "Trapline"]}], "fragments": ["Alchemaniac", "Arcane Conduit", "Armadylean Decree", "Bandosian Might", "Barbarian Pest Wars", "Bottomless Quiver", "Briar Shield", "Catch Of The Day", "Certified Farmer", "Chef's Catch", "Chinchonkers", "Clued In", "Crack in the Armour", "Deeper Pockets", "Dine & Dash", "Divine Restoration", "Dragon On a Bit", "Enchanted Jeweler", "Field Forager", "Golden Brick Road", "Grave Robber", "Heavy Handoff", "Homewrecker", "Hot on the Trail", "Imcando's Apprentice", "Just Druid!", "Larger Recharger", "Livin' On A Prayer", "Longshot", "Message In A Bottle", "Mixologist", "Molten Miner", "Mother's Magic Fossils", "Patch Cycle", "Plank Stretcher", "Praying Respects", "Pro Tips", "Profletchional", "Rock Solid", "Rogues' Chompy Farm", "Rooty Tooty 2x Runeys", "Rumple-Bow-String", "Rune Escape", "Saradominist Defence", "Second Opinion", "Seedy Business", "Slash & Burn", "Slay 'n' Pay", "Slay All Day", "Smithing Double", "Smooth Criminal", "Special Discount", "Superior Tracking", "Tactical Duelist", "Thrall Damage", "Trapline", "Unholy Ranger", "Unholy Warrior", "Unholy Wizard", "Venomaster", "Zamorakian Sight"]};
-const sets=DATA.sets, fragments=DATA.fragments;
+const DATA = {
+  "sets": [
+    {
+      "name": "Absolute Unit",
+      "need": 2,
+      "effect": "Monster combat damage taken is reduced by 30% with two fragments or 50% with three. Reflects 50% or 100% of the damage remaining after the reduction.",
+      "fragments": ["Dragon On a Bit", "Rune Escape", "Superior Tracking", "Armadylean Decree", "Divine Restoration", "Tactical Duelist", "Saradominist Defence", "Venomaster", "Briar Shield"]
+    },
+    {
+      "name": "The Alchemist",
+      "need": 3,
+      "effect": "Batches supported potion-making, herb cleaning and cooking actions from one make action.",
+      "fragments": ["Golden Brick Road", "Dine & Dash", "Slay All Day", "Certified Farmer", "Homewrecker", "Mixologist", "Just Druid!", "Patch Cycle"]
+    },
+    {
+      "name": "Chain Magic",
+      "need": 2,
+      "effect": "Accurate Magic attacks have a 30% chance of an extra hit with two fragments or 60% with three.",
+      "fragments": ["Thrall Damage", "Unholy Wizard", "Zamorakian Sight", "Mother's Magic Fossils", "Deeper Pockets", "Rooty Tooty 2x Runeys", "Hot on the Trail", "Imcando's Apprentice", "Crack in the Armour"]
+    },
+    {
+      "name": "The Craftsman",
+      "need": 3,
+      "effect": "Batches supported Crafting, Smithing and Fletching actions, including gem bolt tips.",
+      "fragments": ["Rumple-Bow-String", "Dragon On a Bit", "Imcando's Apprentice", "Grave Robber", "Profletchional", "Pro Tips"]
+    },
+    {
+      "name": "Double Tap",
+      "need": 2,
+      "effect": "Accurate Ranged attacks have a 30% chance of an extra hit with two fragments or 60% with three.",
+      "fragments": ["Smithing Double", "Rumple-Bow-String", "Rogues' Chompy Farm", "Unholy Ranger", "Armadylean Decree", "Chinchonkers", "Pro Tips", "Longshot", "Trapline"]
+    },
+    {
+      "name": "Drakan's Touch",
+      "need": 2,
+      "effect": "Direct damaging attacks have a 50% chance to heal 5% of damage dealt with two fragments or 10% with three.",
+      "fragments": ["Unholy Wizard", "Zamorakian Sight", "Clued In", "Unholy Ranger", "Praying Respects", "Larger Recharger", "Special Discount", "Crack in the Armour"]
+    },
+    {
+      "name": "Endless Knowledge",
+      "need": 3,
+      "effect": "Claim the Arcane grimoire from the Sage to switch spellbooks while the set is active.",
+      "fragments": ["Arcane Conduit", "Thrall Damage", "Enchanted Jeweler", "Alchemaniac", "Plank Stretcher", "Mother's Magic Fossils"]
+    },
+    {
+      "name": "Fast Metabolism",
+      "need": 2,
+      "effect": "Natural Hitpoints recovery ticks occur four times as often.",
+      "fragments": ["Grave Robber", "Rock Solid", "Bandosian Might", "Larger Recharger", "Hot on the Trail", "Venomaster"]
+    },
+    {
+      "name": "Greedy Gatherer",
+      "need": 2,
+      "effect": "Doubles eligible gathered resources with two fragments and triples them with three. Bonus resources grant experience.",
+      "fragments": ["Message In A Bottle", "Molten Miner", "Rock Solid", "Certified Farmer", "Chef's Catch", "Slash & Burn", "Just Druid!", "Patch Cycle"]
+    },
+    {
+      "name": "Knife's Edge",
+      "need": 2,
+      "effect": "Increases max damage per missing Hitpoint by 0.3% with two fragments or 0.6% with three.",
+      "fragments": ["Barbarian Pest Wars", "Message In A Bottle", "Slay All Day", "Bottomless Quiver", "Livin' On A Prayer", "Praying Respects", "Unholy Warrior", "Saradominist Defence", "Longshot", "Second Opinion"]
+    },
+    {
+      "name": "Last Recall",
+      "need": 4,
+      "effect": "Claim the Crystal of Memories from the Sage to save a location and return to it while the set is active. Instance restrictions apply.",
+      "fragments": ["Enchanted Jeweler", "Rune Escape", "Clued In", "Slay 'n' Pay", "Superior Tracking", "Chinchonkers", "Homewrecker", "Profletchional", "Rooty Tooty 2x Runeys", "Smooth Criminal"]
+    },
+    {
+      "name": "Personal Banker",
+      "need": 2,
+      "effect": "Eligible gathered resources have a 50% chance of going to your bank with two fragments and are sent there with three if space allows.",
+      "fragments": ["Smithing Double", "Alchemaniac", "Molten Miner", "Seedy Business", "Catch Of The Day", "Deeper Pockets", "Field Forager"]
+    },
+    {
+      "name": "Trailblazer",
+      "need": 3,
+      "effect": "Claim the Portable Waystone from the Sage to teleport to unlocked destinations while the set is active.",
+      "fragments": ["Arcane Conduit", "Golden Brick Road", "Bottomless Quiver", "Seedy Business", "Chef's Catch", "Smooth Criminal", "Unholy Warrior", "Second Opinion"]
+    },
+    {
+      "name": "Twin Strikes",
+      "need": 2,
+      "effect": "Accurate Melee attacks have a 30% chance of an extra hit with two fragments or 60% with three.",
+      "fragments": ["Barbarian Pest Wars", "Slay 'n' Pay", "Divine Restoration", "Livin' On A Prayer", "Tactical Duelist", "Bandosian Might", "Special Discount", "Heavy Handoff"]
+    },
+    {
+      "name": "Unchained Talent",
+      "need": 3,
+      "effect": "Gives an effective +8 boost to non-combat skills while active.",
+      "fragments": ["Plank Stretcher", "Rogues' Chompy Farm", "Dine & Dash", "Catch Of The Day", "Slash & Burn", "Mixologist", "Trapline"]
+    }
+  ],
+  "fragments": [
+    "Alchemaniac",
+    "Arcane Conduit",
+    "Armadylean Decree",
+    "Bandosian Might",
+    "Barbarian Pest Wars",
+    "Bottomless Quiver",
+    "Briar Shield",
+    "Catch Of The Day",
+    "Certified Farmer",
+    "Chef's Catch",
+    "Chinchonkers",
+    "Clued In",
+    "Crack in the Armour",
+    "Deeper Pockets",
+    "Dine & Dash",
+    "Divine Restoration",
+    "Dragon On a Bit",
+    "Enchanted Jeweler",
+    "Field Forager",
+    "Golden Brick Road",
+    "Grave Robber",
+    "Heavy Handoff",
+    "Homewrecker",
+    "Hot on the Trail",
+    "Imcando's Apprentice",
+    "Just Druid!",
+    "Larger Recharger",
+    "Livin' On A Prayer",
+    "Longshot",
+    "Message In A Bottle",
+    "Mixologist",
+    "Molten Miner",
+    "Mother's Magic Fossils",
+    "Patch Cycle",
+    "Plank Stretcher",
+    "Praying Respects",
+    "Pro Tips",
+    "Profletchional",
+    "Rock Solid",
+    "Rogues' Chompy Farm",
+    "Rooty Tooty 2x Runeys",
+    "Rumple-Bow-String",
+    "Rune Escape",
+    "Saradominist Defence",
+    "Second Opinion",
+    "Seedy Business",
+    "Slash & Burn",
+    "Slay 'n' Pay",
+    "Slay All Day",
+    "Smithing Double",
+    "Smooth Criminal",
+    "Special Discount",
+    "Superior Tracking",
+    "Tactical Duelist",
+    "Thrall Damage",
+    "Trapline",
+    "Unholy Ranger",
+    "Unholy Warrior",
+    "Unholy Wizard",
+    "Venomaster",
+    "Zamorakian Sight"
+  ]
+};
+
+const sets = DATA.sets;
+const fragments = DATA.fragments;
 const $=id=>document.getElementById(id);
 let selected=new Set(), limit=8;
 const key='shatteredRelicsLoadoutsV1';
